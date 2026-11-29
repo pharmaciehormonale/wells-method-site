@@ -41,8 +41,18 @@ export default function CGV() {
           <p>Le paiement peut s'effectuer en une ou plusieurs fois, selon les conditions convenues entre les parties.</p>
           <p>En cas de paiement échelonné, le client s'engage à respecter les échéances convenues.</p>
           <p>Tout défaut de paiement d'une seule mensualité rend immédiatement exigible le solde total restant dû.</p>
+          <p>
+            <strong>Politique de remboursement :</strong> une fois le plan personnalisé établi et transmis au client, 
+            aucun remboursement ne pourra être exigé, quelle que soit la formule de paiement choisie (comptant ou échelonnée). 
+            Le client reconnaît que la prestation de conseil et d'élaboration du plan est réputée exécutée dès sa transmission.
+          </p>
 
           <h2 className="text-2xl font-semibold text-[#0f2c4a] mt-8 mb-4">Article 3 – Retard ou défaut de paiement</h2>
+          <p>
+            <strong>Pénalités de retard :</strong> toute mensualité non réglée à son échéance donne lieu, de plein droit 
+            et sans mise en demeure préalable, à l'application de frais de retard égaux à 10 % du montant de la mensualité 
+            due, par mois de retard entamé.
+          </p>
           <p>
             <strong>Frais en cas de retard de paiement :</strong> en cas de retard de paiement et après avoir effectué 
             au minimum 2 rappels écrits, le dossier sera transmis à notre agence externe de recouvrement, qui appliquera 
@@ -51,10 +61,16 @@ export default function CGV() {
               www.fairpay.ch
             </a>.
           </p>
-          <p>Ces frais viendront s'ajouter au montant total dû par le client.</p>
+          <p>Ces frais viendront s'ajouter au montant total dû par le client, en complément des pénalités de retard visées ci-dessus.</p>
           <p>
             En cas de non-paiement, l'accès à la formation et au groupe Discord sera définitivement supprimé, 
             sans possibilité de réactivation.
+          </p>
+          <p>
+            <strong>Poursuites en cas d'impayé :</strong> à défaut de régularisation après mise en demeure restée infructueuse, 
+            Smart Conception Rupp se réserve le droit d'engager toute action judiciaire utile au recouvrement des sommes dues, 
+            y compris devant les juridictions compétentes, sans préjudice des frais de recouvrement, intérêts et pénalités 
+            applicables.
           </p>
 
           <h2 className="text-2xl font-semibold text-[#0f2c4a] mt-8 mb-4">Article 4 – Accès à la formation</h2>
