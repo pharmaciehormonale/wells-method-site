@@ -54,23 +54,14 @@ export default function CGV() {
             due, par mois de retard entamé.
           </p>
           <p>
-            <strong>Frais en cas de retard de paiement :</strong> en cas de retard de paiement et après avoir effectué 
-            au minimum 2 rappels écrits, le dossier sera transmis à notre agence externe de recouvrement, qui appliquera 
-            des frais de traitement qui seront exigibles selon{" "}
-            <a href="https://www.fairpay.ch" target="_blank" rel="noopener noreferrer" className="text-amber-600 hover:underline">
-              www.fairpay.ch
-            </a>.
-          </p>
-          <p>Ces frais viendront s'ajouter au montant total dû par le client, en complément des pénalités de retard visées ci-dessus.</p>
-          <p>
             En cas de non-paiement, l'accès à la formation et au groupe Discord sera définitivement supprimé, 
             sans possibilité de réactivation.
           </p>
           <p>
-            <strong>Poursuites en cas d'impayé :</strong> à défaut de régularisation après mise en demeure restée infructueuse, 
-            Smart Conception Rupp se réserve le droit d'engager toute action judiciaire utile au recouvrement des sommes dues, 
-            y compris devant les juridictions compétentes, sans préjudice des frais de recouvrement, intérêts et pénalités 
-            applicables.
+            <strong>Poursuites en cas d'impayé :</strong> dès le premier retard de paiement constaté, 
+            Smart Conception Rupp se réserve le droit d'engager toute action utile au recouvrement des sommes dues, 
+            y compris des poursuites judiciaires devant les juridictions compétentes, sans préjudice des pénalités 
+            de retard prévues ci-dessus.
           </p>
 
           <h2 className="text-2xl font-semibold text-[#0f2c4a] mt-8 mb-4">Article 4 – Accès à la formation</h2>
